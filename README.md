@@ -1,4 +1,4 @@
-**Detección de Riesgo de Stroke Utilizando Machine Learning y Análisis Exploratorio**
+## **Detección de Riesgo de Stroke Utilizando Machine Learning y Análisis Exploratorio**
 
 **Descripción del Proyecto — Análisis de ACV (Stroke) con Python**
 
